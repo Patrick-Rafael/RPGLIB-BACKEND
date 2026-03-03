@@ -1,0 +1,747 @@
+DEBUG 2026-02-27 23:48:25,653 [2    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2026-02-27 23:48:26,160 [2    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2026-02-27 23:48:26,170 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.Web.Host.Startup.RPGLIBWebHostModule, RPGLIB.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,171 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBWebCoreModule, RPGLIB.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,171 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBApplicationModule, RPGLIB.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,172 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBCoreModule, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,172 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,172 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,173 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,173 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,174 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.EntityFrameworkCore.RPGLIBEntityFrameworkModule, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,174 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,174 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,174 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,175 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,175 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,175 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,176 [2    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2026-02-27 23:48:26,302 [2    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-02-27 23:48:26,302 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-02-27 23:48:26,302 [2    ] o.Configuration.LanguageManagementConfig - Converted RPGLIB (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-02-27 23:48:26,302 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-02-27 23:48:26,553 [2    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: RPGLIB.EntityFrameworkCore.RPGLIBDbContext, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-02-27 23:48:26,673 [2    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2026-02-27 23:48:26,720 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2026-02-27 23:48:26,750 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2026-02-27 23:48:26,762 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: RPGLIB
+DEBUG 2026-02-27 23:48:26,780 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2026-02-27 23:48:26,787 [2    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2026-02-27 23:48:26,792 [2    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[RPGLIB.MultiTenancy.Tenant, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[RPGLIB.Authorization.Users.User, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2026-02-27 23:48:26,805 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2026-02-27 23:48:26,805 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.CreateUserDto
+DEBUG 2026-02-27 23:48:26,808 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.UserDto
+DEBUG 2026-02-27 23:48:26,809 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2026-02-27 23:48:26,809 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.UserLoginInfoDto
+DEBUG 2026-02-27 23:48:26,809 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Roles.Dto.PermissionDto
+DEBUG 2026-02-27 23:48:26,809 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2026-02-27 23:48:26,809 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.TenantDto
+INFO  2026-02-27 23:48:28,624 [2    ] tCore.Builder.RequestLocalizationOptions - Supported Request Localization Cultures: en,es-MX,fr,de,it,nl,pt-BR,tr,ru,ar,fa,ja,zh-Hans
+INFO  2026-02-27 23:48:28,946 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/ - - -
+INFO  2026-02-27 23:48:28,976 [2    ] Microsoft.Hosting.Lifetime               - Application started. Press Ctrl+C to shut down.
+INFO  2026-02-27 23:48:28,978 [2    ] Microsoft.Hosting.Lifetime               - Hosting environment: Development
+INFO  2026-02-27 23:48:28,978 [2    ] Microsoft.Hosting.Lifetime               - Content root path: C:\Users\Patrick Rafael\Desktop\Projeto RPG\backend\src\RPGLIB.Web.Host
+INFO  2026-02-27 23:48:29,156 [11   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-02-27 23:48:29,201 [11   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller RPGLIB.Web.Host.Controllers.HomeController (RPGLIB.Web.Host).
+INFO  2026-02-27 23:48:29,379 [15   ] vc.Infrastructure.RedirectResultExecutor - Executing RedirectResult, redirecting to /swagger.
+INFO  2026-02-27 23:48:29,391 [15   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host) in 179.7914ms
+INFO  2026-02-27 23:48:29,392 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-02-27 23:48:29,403 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger - - -
+INFO  2026-02-27 23:48:29,411 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/ - 302 - - 469.5976ms
+INFO  2026-02-27 23:48:29,413 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger - 301 - - 10.1157ms
+INFO  2026-02-27 23:48:29,478 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/index.html - - -
+INFO  2026-02-27 23:48:29,525 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/index.html - 200 - text/html;charset=utf-8 75.2780ms
+INFO  2026-02-27 23:48:29,616 [7    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/swagger-ui-bundle.js - - -
+INFO  2026-02-27 23:48:29,616 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/swagger-ui.css - - -
+INFO  2026-02-27 23:48:29,634 [14   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+INFO  2026-02-27 23:48:29,667 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/swagger-ui-standalone-preset.js - - -
+INFO  2026-02-27 23:48:29,696 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/swagger-ui.css - 200 154949 text/css 52.3045ms
+INFO  2026-02-27 23:48:29,699 [7    ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+INFO  2026-02-27 23:48:29,702 [11   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+INFO  2026-02-27 23:48:29,709 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/swagger-ui-standalone-preset.js - 200 229223 text/javascript 38.2435ms
+INFO  2026-02-27 23:48:29,717 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/ui/abp.js - - -
+INFO  2026-02-27 23:48:29,727 [7    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/swagger-ui-bundle.js - 200 1484234 text/javascript 111.2521ms
+INFO  2026-02-27 23:48:29,745 [11   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger/ui/abp.js'. Physical path: 'C:\Users\Patrick Rafael\Desktop\Projeto RPG\backend\src\RPGLIB.Web.Host\wwwroot\swagger\ui\abp.js'
+INFO  2026-02-27 23:48:29,747 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/ui/abp.js - 200 3697 text/javascript 29.7772ms
+INFO  2026-02-27 23:48:29,750 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/ui/abp.swagger.js - - -
+INFO  2026-02-27 23:48:29,757 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - - -
+INFO  2026-02-27 23:48:29,761 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript;+charset=utf-8 2.7918ms
+INFO  2026-02-27 23:48:29,763 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_vs/browserLink - - -
+INFO  2026-02-27 23:48:29,777 [16   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger/ui/abp.swagger.js'. Physical path: 'C:\Users\Patrick Rafael\Desktop\Projeto RPG\backend\src\RPGLIB.Web.Host\wwwroot\swagger\ui\abp.swagger.js'
+INFO  2026-02-27 23:48:29,779 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/ui/abp.swagger.js - 200 8029 text/javascript 28.9857ms
+INFO  2026-02-27 23:48:29,805 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 41.0581ms
+INFO  2026-02-27 23:48:29,928 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - - -
+INFO  2026-02-27 23:48:29,930 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-02-27 23:48:29,935 [16   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "SetCookie", controller = "AntiForgery", area = ""}. Executing controller action with signature Void SetCookie() on controller RPGLIB.Web.Host.Controllers.AntiForgeryController (RPGLIB.Web.Host).
+INFO  2026-02-27 23:48:29,956 [11   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:48:29,965 [11   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host) in 28.3455ms
+INFO  2026-02-27 23:48:29,966 [11   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-02-27 23:48:29,968 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - 200 - application/json;+charset=utf-8 40.0401ms
+INFO  2026-02-27 23:48:29,970 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - - -
+INFO  2026-02-27 23:48:29,981 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/favicon-32x32.png - - -
+INFO  2026-02-27 23:48:30,011 [11   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+INFO  2026-02-27 23:48:30,013 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/favicon-32x32.png - 200 628 image/png 32.2605ms
+INFO  2026-02-27 23:48:30,016 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 45.6965ms
+INFO  2026-02-27 23:49:22,159 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:49:22,165 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:49:22,173 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 17.3654ms
+INFO  2026-02-27 23:49:22,178 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:49:22,180 [16   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:49:22,187 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:49:22,196 [16   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:49:22,487 [31   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:49:22,542 [31   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 344.3462ms
+INFO  2026-02-27 23:49:22,543 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:49:22,547 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 370.6398ms
+INFO  2026-02-27 23:49:22,550 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:49:22,552 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:49:22,553 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 2.9284ms
+INFO  2026-02-27 23:49:22,555 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:49:22,556 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:49:22,558 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:49:22,562 [31   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:49:22,573 [31   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:49:22,584 [31   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 20.0163ms
+INFO  2026-02-27 23:49:22,585 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:49:22,587 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 32.2450ms
+INFO  2026-02-27 23:51:18,670 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:51:18,673 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:18,675 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 5.1729ms
+INFO  2026-02-27 23:51:18,679 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:51:18,680 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:18,682 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:51:18,685 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:51:18,698 [32   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:51:18,700 [32   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 13.9531ms
+INFO  2026-02-27 23:51:18,701 [32   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:51:18,702 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 24.5120ms
+INFO  2026-02-27 23:51:18,724 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:51:18,726 [32   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:18,728 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 3.7918ms
+INFO  2026-02-27 23:51:18,733 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:51:18,734 [32   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:18,737 [32   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:51:18,739 [32   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:51:18,741 [32   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:51:18,742 [32   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 2.4265ms
+INFO  2026-02-27 23:51:18,743 [32   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:51:18,773 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 10.8464ms
+INFO  2026-02-27 23:51:31,961 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:51:31,964 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:31,968 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 6.9630ms
+INFO  2026-02-27 23:51:31,982 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:51:31,984 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:31,989 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:51:31,994 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:51:32,017 [32   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:51:32,021 [32   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 24.8726ms
+INFO  2026-02-27 23:51:32,022 [32   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:51:32,025 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 42.2373ms
+INFO  2026-02-27 23:51:32,090 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:51:32,092 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:32,095 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 3.7998ms
+INFO  2026-02-27 23:51:32,109 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:51:32,112 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:51:32,114 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:51:32,119 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:51:32,121 [15   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:51:32,123 [15   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 3.0404ms
+INFO  2026-02-27 23:51:32,125 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:51:32,127 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 19.3740ms
+INFO  2026-02-27 23:53:46,264 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:53:46,266 [32   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:53:46,268 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 3.5251ms
+INFO  2026-02-27 23:53:46,290 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:53:46,291 [32   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:53:46,294 [32   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:53:46,298 [32   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:53:46,312 [5    ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:53:46,314 [5    ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 14.7884ms
+INFO  2026-02-27 23:53:46,315 [5    ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:53:46,317 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 27.3152ms
+INFO  2026-02-27 23:53:46,328 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:53:46,329 [5    ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:53:46,330 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 2.4618ms
+INFO  2026-02-27 23:53:46,333 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:53:46,334 [5    ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:53:46,335 [5    ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:53:46,338 [5    ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:53:46,340 [5    ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:53:46,342 [5    ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 2.5487ms
+INFO  2026-02-27 23:53:46,343 [5    ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:53:46,344 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 11.5479ms
+INFO  2026-02-27 23:54:03,583 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:54:03,584 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:03,585 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 2.6002ms
+INFO  2026-02-27 23:54:03,593 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:54:03,594 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:03,596 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:54:03,599 [31   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:54:03,610 [15   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:54:03,611 [15   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 11.9576ms
+INFO  2026-02-27 23:54:03,612 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:54:03,613 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 20.8667ms
+INFO  2026-02-27 23:54:03,638 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:54:03,639 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:03,641 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 4.3423ms
+INFO  2026-02-27 23:54:03,647 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:54:03,648 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:03,649 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:54:03,651 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:54:03,654 [15   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:54:03,656 [15   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 3.2423ms
+INFO  2026-02-27 23:54:03,657 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:54:03,659 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 11.6243ms
+INFO  2026-02-27 23:54:20,339 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:54:20,340 [5    ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,342 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 3.5578ms
+INFO  2026-02-27 23:54:20,412 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:54:20,413 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:54:20,415 [5    ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,451 [32   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,453 [32   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 40.5170ms
+INFO  2026-02-27 23:54:20,456 [5    ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:54:20,460 [5    ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:54:20,503 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-27 23:54:20,527 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,530 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:54:20,536 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-27 23:54:20,548 [31   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:54:20,550 [31   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 87.9131ms
+INFO  2026-02-27 23:54:20,552 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:54:20,554 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 141.3687ms
+INFO  2026-02-27 23:54:20,567 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:54:20,568 [5    ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,590 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 3.3951ms
+INFO  2026-02-27 23:54:20,592 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:54:20,593 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,618 [15   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:54:20,641 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:54:20,643 [15   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 105.6623ms
+INFO  2026-02-27 23:54:20,644 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-27 23:54:20,646 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 185.9027ms
+INFO  2026-02-27 23:54:20,647 [31   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:54:20,650 [31   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:54:20,652 [31   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 3.2769ms
+INFO  2026-02-27 23:54:20,654 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:54:20,655 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 63.5164ms
+INFO  2026-02-27 23:54:20,656 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-27 23:54:20,658 [31   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-27 23:54:20,660 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:54:20,664 [31   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-27 23:54:20,667 [31   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-27 23:54:20,669 [31   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 3.5617ms
+INFO  2026-02-27 23:54:20,670 [31   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-27 23:54:20,678 [31   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 15.1139ms
+INFO  2026-02-28 00:00:02,528 [37   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:00:02,529 [37   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:02,531 [37   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 4.1180ms
+INFO  2026-02-28 00:00:02,769 [35   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:00:02,772 [35   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:02,779 [35   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:00:02,788 [35   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:00:02,858 [35   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:00:02,860 [35   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 70.924ms
+INFO  2026-02-28 00:00:02,861 [35   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:00:02,887 [35   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 100.3989ms
+INFO  2026-02-28 00:00:02,911 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:00:02,913 [39   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:02,914 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 3.3815ms
+INFO  2026-02-28 00:00:02,960 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:00:02,961 [39   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:02,963 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:00:02,968 [39   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:00:02,972 [39   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:00:02,974 [39   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 4.0835ms
+INFO  2026-02-28 00:00:02,975 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:00:02,976 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 16.7202ms
+INFO  2026-02-28 00:00:03,981 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:00:04,007 [39   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:04,012 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:00:04,024 [39   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:00:04,053 [39   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:00:04,060 [39   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 30.809ms
+INFO  2026-02-28 00:00:04,067 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:00:04,069 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 132.6966ms
+INFO  2026-02-28 00:00:04,151 [37   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:00:04,171 [37   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:04,179 [37   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:00:04,183 [37   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:00:04,187 [37   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:00:04,190 [37   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 4.9695ms
+INFO  2026-02-28 00:00:04,191 [37   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:00:04,192 [37   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 48.7535ms
+INFO  2026-02-28 00:00:04,777 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:00:04,778 [39   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:04,779 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:00:04,781 [39   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:00:04,820 [40   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:00:04,822 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 39.3613ms
+INFO  2026-02-28 00:00:04,822 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:00:04,823 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 46.8534ms
+INFO  2026-02-28 00:00:04,838 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:00:04,839 [40   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:00:04,840 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:00:04,843 [40   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:00:04,845 [40   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:00:04,847 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 2.3272ms
+INFO  2026-02-28 00:00:04,847 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:00:04,848 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 10.4603ms
+INFO  2026-02-28 00:01:11,893 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:11,897 [40   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:11,902 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 9.5167ms
+INFO  2026-02-28 00:01:11,932 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:11,935 [40   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:11,939 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:11,948 [40   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:01:11,983 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:11,986 [38   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:11,990 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:11,995 [38   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:01:12,037 [39   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:12,042 [39   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 89.9189ms
+INFO  2026-02-28 00:01:12,074 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:12,108 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 145.2943ms
+INFO  2026-02-28 00:01:12,130 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:12,159 [38   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:12,161 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 50.6660ms
+INFO  2026-02-28 00:01:12,162 [43   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:12,190 [43   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 168.4134ms
+INFO  2026-02-28 00:01:12,192 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:12,218 [43   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:12,221 [38   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:12,246 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 266.7719ms
+INFO  2026-02-28 00:01:12,269 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:12,271 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:12,274 [40   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:12,305 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:12,308 [38   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:01:12,310 [40   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:01:12,312 [40   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:12,313 [38   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:12,315 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 3.6329ms
+INFO  2026-02-28 00:01:12,316 [38   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 5.4114ms
+INFO  2026-02-28 00:01:12,318 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:12,319 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:12,321 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 156.0287ms
+INFO  2026-02-28 00:01:12,322 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 73.3992ms
+INFO  2026-02-28 00:01:14,202 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:14,204 [40   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:14,208 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:14,213 [40   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:01:14,227 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:14,229 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:14,233 [43   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:14,264 [43   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:01:14,266 [40   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:14,269 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 54.1884ms
+INFO  2026-02-28 00:01:14,270 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:14,277 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 71.2207ms
+INFO  2026-02-28 00:01:14,287 [40   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:14,290 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 23.6496ms
+INFO  2026-02-28 00:01:14,293 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:14,294 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 67.7465ms
+INFO  2026-02-28 00:01:14,388 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:14,390 [40   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:14,392 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:14,394 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:14,424 [39   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:14,426 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:14,428 [40   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:01:14,429 [39   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:01:14,431 [39   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:14,433 [40   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:14,434 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 4.4461ms
+INFO  2026-02-28 00:01:14,435 [39   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 3.3783ms
+INFO  2026-02-28 00:01:14,436 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:14,438 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:14,439 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 47.0596ms
+INFO  2026-02-28 00:01:14,440 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 53.3076ms
+INFO  2026-02-28 00:01:28,150 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/TokenAuth/Authenticate - - -
+INFO  2026-02-28 00:01:28,151 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:28,151 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/TokenAuth/Authenticate - 204 - - 1.8509ms
+INFO  2026-02-28 00:01:28,152 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:44311/api/TokenAuth/Authenticate - application/json 77
+INFO  2026-02-28 00:01:28,153 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:28,155 [43   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Controllers.TokenAuthController.Authenticate (RPGLIB.Web.Core)'
+INFO  2026-02-28 00:01:28,162 [43   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "Authenticate", controller = "TokenAuth", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Models.TokenAuth.AuthenticateResultModel] Authenticate(RPGLIB.Models.TokenAuth.AuthenticateModel) on controller RPGLIB.Controllers.TokenAuthController (RPGLIB.Web.Core).
+INFO  2026-02-28 00:01:28,567 [40   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:28,568 [40   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Controllers.TokenAuthController.Authenticate (RPGLIB.Web.Core) in 405.2877ms
+INFO  2026-02-28 00:01:28,569 [40   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Controllers.TokenAuthController.Authenticate (RPGLIB.Web.Core)'
+INFO  2026-02-28 00:01:28,570 [40   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:44311/api/TokenAuth/Authenticate - 200 - application/json;+charset=utf-8 417.5626ms
+INFO  2026-02-28 00:01:29,159 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:29,161 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,161 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/AbpUserConfiguration/GetAll - 204 - - 2.2688ms
+INFO  2026-02-28 00:01:29,163 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - - -
+INFO  2026-02-28 00:01:29,164 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,231 [42   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:29,233 [42   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetAll", controller = "AbpUserConfiguration", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.JsonResult] GetAll() on controller Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController (Abp.AspNetCore).
+INFO  2026-02-28 00:01:29,336 [43   ] rastructure.SystemTextJsonResultExecutor - Executing JsonResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:29,339 [43   ] c.Infrastructure.ControllerActionInvoker - Executed action Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore) in 104.6394ms
+INFO  2026-02-28 00:01:29,339 [43   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'Abp.AspNetCore.Mvc.Controllers.AbpUserConfigurationController.GetAll (Abp.AspNetCore)'
+INFO  2026-02-28 00:01:29,340 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AbpUserConfiguration/GetAll - 200 - application/json;+charset=utf-8 177.3677ms
+INFO  2026-02-28 00:01:29,345 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:29,346 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,347 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 204 - - 2.2530ms
+INFO  2026-02-28 00:01:29,353 [43   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - - -
+INFO  2026-02-28 00:01:29,354 [43   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,356 [43   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:29,358 [43   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "GetCurrentLoginInformations", controller = "Session"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.Sessions.Dto.GetCurrentLoginInformationsOutput] GetCurrentLoginInformations() on controller RPGLIB.Sessions.SessionAppService (RPGLIB.Application).
+INFO  2026-02-28 00:01:29,368 [38   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-02-28 00:01:29,370 [38   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application) in 10.3572ms
+INFO  2026-02-28 00:01:29,370 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Sessions.SessionAppService.GetCurrentLoginInformations (RPGLIB.Application)'
+INFO  2026-02-28 00:01:29,371 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/api/services/app/Session/GetCurrentLoginInformations - 200 - application/json;+charset=utf-8 18.7474ms
+INFO  2026-02-28 00:01:29,498 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 OPTIONS https://localhost:44311/signalr/negotiate?enc_auth_token=wNYmO41%2F48SHNstaLVXxHCCre29BZQl1NhC6NM3R3rzpXtPQxVzH6jEzA%2FQhXFN5tu6Fk7pO53uppm1mVXMZgxbyRVz26dnepi%2FFyB6axBY%2B6gq1GL%2BuRQgoiFUCjRN2p8w6LevViwKlHyWZZJZO1DGVSjAi1m2U%2Bog9pkHw9%2FQR4Nl%2FDPnoP9JYDMpZ1zxx09u6s0GZ9%2FQ5Sjk%2BL0UfcSCbl38X8he5w9UIn%2FHvxh7ysM1CiPLsoOwtbiieSRVmrmt0JjnipAn4%2FK283F8GrGwzwgehWsqefmUnM0ckMwNfOaJqxA4FdQOAkJd5W%2BXxvn0EW4DBPN18ygT5%2BVHg%2FBfrxQkJ4UKKwiuVhh2SKEoUj%2BsWMTcim5KzmTV5hgWiwaZNep8bK%2FjqBz4S%2FwGeE91KUq37jJprzeWe0QJ5CQu8i7cFzbvTf7kikmp2KOq%2BV2qEiECQkP1wf3jgQxfoYgzoufnBo1%2BZGZV5cwWl3RajG7ZvqJvB2Exhw%2BTPvD9r4rUIuwG0AOadYyQ%2BAPNCzoR%2F%2F0iBPz19jyQUWDwdQo%2Buc1uQ0dy8LAYauFf9sWcVfZ2%2Brx%2B76oLjeWlbQsN5Z%2BYTHCCeGoDxM%2BKM1q7gonEny6zcSRKuWA3qnZCrv50z9XH5mZoqt%2BmEcXg7xLT6cCiAj8kRu0fAO%2Bdt81qEdri95V9VBUS5OwS2HqAsFSSESMKFxvn0JcRwhUkigu2vURMd7EUjb2DvDm%2BbaCf3b6MaeGAIuqBlFzLCXuJHzVnKuUeQcHJv4IFeABNqu%2FAvHkl2cL11SdoYvFfOKd3h4B1FHt2pAurwbbngHnUopyNNJkzLXWpn0hUvetARu2pXjo94uTdal2oMdVCNIYDFy4HszR%2BEj2XMk4DYp6mnRnHGjj4Hyvaaq3bXK1dSmYDK2SPG2%2FNiEO9XebNFK%2FDIbVjDXks3zqBa3tUCKnB2ZY%2BuN5%2BEI%2FvkrIY26Olt6%2BtHmtkm%2B6LSpd4wUcEIuvUCMT%2BdBvQMMLfaAJBnEkua%2Fkdeb7xYl7oqTiVJaFnSw1Phgg%3D%3D&negotiateVersion=1 - - -
+INFO  2026-02-28 00:01:29,500 [38   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,507 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 OPTIONS https://localhost:44311/signalr/negotiate?enc_auth_token=wNYmO41%2F48SHNstaLVXxHCCre29BZQl1NhC6NM3R3rzpXtPQxVzH6jEzA%2FQhXFN5tu6Fk7pO53uppm1mVXMZgxbyRVz26dnepi%2FFyB6axBY%2B6gq1GL%2BuRQgoiFUCjRN2p8w6LevViwKlHyWZZJZO1DGVSjAi1m2U%2Bog9pkHw9%2FQR4Nl%2FDPnoP9JYDMpZ1zxx09u6s0GZ9%2FQ5Sjk%2BL0UfcSCbl38X8he5w9UIn%2FHvxh7ysM1CiPLsoOwtbiieSRVmrmt0JjnipAn4%2FK283F8GrGwzwgehWsqefmUnM0ckMwNfOaJqxA4FdQOAkJd5W%2BXxvn0EW4DBPN18ygT5%2BVHg%2FBfrxQkJ4UKKwiuVhh2SKEoUj%2BsWMTcim5KzmTV5hgWiwaZNep8bK%2FjqBz4S%2FwGeE91KUq37jJprzeWe0QJ5CQu8i7cFzbvTf7kikmp2KOq%2BV2qEiECQkP1wf3jgQxfoYgzoufnBo1%2BZGZV5cwWl3RajG7ZvqJvB2Exhw%2BTPvD9r4rUIuwG0AOadYyQ%2BAPNCzoR%2F%2F0iBPz19jyQUWDwdQo%2Buc1uQ0dy8LAYauFf9sWcVfZ2%2Brx%2B76oLjeWlbQsN5Z%2BYTHCCeGoDxM%2BKM1q7gonEny6zcSRKuWA3qnZCrv50z9XH5mZoqt%2BmEcXg7xLT6cCiAj8kRu0fAO%2Bdt81qEdri95V9VBUS5OwS2HqAsFSSESMKFxvn0JcRwhUkigu2vURMd7EUjb2DvDm%2BbaCf3b6MaeGAIuqBlFzLCXuJHzVnKuUeQcHJv4IFeABNqu%2FAvHkl2cL11SdoYvFfOKd3h4B1FHt2pAurwbbngHnUopyNNJkzLXWpn0hUvetARu2pXjo94uTdal2oMdVCNIYDFy4HszR%2BEj2XMk4DYp6mnRnHGjj4Hyvaaq3bXK1dSmYDK2SPG2%2FNiEO9XebNFK%2FDIbVjDXks3zqBa3tUCKnB2ZY%2BuN5%2BEI%2FvkrIY26Olt6%2BtHmtkm%2B6LSpd4wUcEIuvUCMT%2BdBvQMMLfaAJBnEkua%2Fkdeb7xYl7oqTiVJaFnSw1Phgg%3D%3D&negotiateVersion=1 - 204 - - 3.9597ms
+INFO  2026-02-28 00:01:29,536 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:44311/signalr/negotiate?enc_auth_token=wNYmO41%2F48SHNstaLVXxHCCre29BZQl1NhC6NM3R3rzpXtPQxVzH6jEzA%2FQhXFN5tu6Fk7pO53uppm1mVXMZgxbyRVz26dnepi%2FFyB6axBY%2B6gq1GL%2BuRQgoiFUCjRN2p8w6LevViwKlHyWZZJZO1DGVSjAi1m2U%2Bog9pkHw9%2FQR4Nl%2FDPnoP9JYDMpZ1zxx09u6s0GZ9%2FQ5Sjk%2BL0UfcSCbl38X8he5w9UIn%2FHvxh7ysM1CiPLsoOwtbiieSRVmrmt0JjnipAn4%2FK283F8GrGwzwgehWsqefmUnM0ckMwNfOaJqxA4FdQOAkJd5W%2BXxvn0EW4DBPN18ygT5%2BVHg%2FBfrxQkJ4UKKwiuVhh2SKEoUj%2BsWMTcim5KzmTV5hgWiwaZNep8bK%2FjqBz4S%2FwGeE91KUq37jJprzeWe0QJ5CQu8i7cFzbvTf7kikmp2KOq%2BV2qEiECQkP1wf3jgQxfoYgzoufnBo1%2BZGZV5cwWl3RajG7ZvqJvB2Exhw%2BTPvD9r4rUIuwG0AOadYyQ%2BAPNCzoR%2F%2F0iBPz19jyQUWDwdQo%2Buc1uQ0dy8LAYauFf9sWcVfZ2%2Brx%2B76oLjeWlbQsN5Z%2BYTHCCeGoDxM%2BKM1q7gonEny6zcSRKuWA3qnZCrv50z9XH5mZoqt%2BmEcXg7xLT6cCiAj8kRu0fAO%2Bdt81qEdri95V9VBUS5OwS2HqAsFSSESMKFxvn0JcRwhUkigu2vURMd7EUjb2DvDm%2BbaCf3b6MaeGAIuqBlFzLCXuJHzVnKuUeQcHJv4IFeABNqu%2FAvHkl2cL11SdoYvFfOKd3h4B1FHt2pAurwbbngHnUopyNNJkzLXWpn0hUvetARu2pXjo94uTdal2oMdVCNIYDFy4HszR%2BEj2XMk4DYp6mnRnHGjj4Hyvaaq3bXK1dSmYDK2SPG2%2FNiEO9XebNFK%2FDIbVjDXks3zqBa3tUCKnB2ZY%2BuN5%2BEI%2FvkrIY26Olt6%2BtHmtkm%2B6LSpd4wUcEIuvUCMT%2BdBvQMMLfaAJBnEkua%2Fkdeb7xYl7oqTiVJaFnSw1Phgg%3D%3D&negotiateVersion=1 - - 0
+INFO  2026-02-28 00:01:29,538 [38   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,546 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint '/signalr/negotiate'
+INFO  2026-02-28 00:01:29,552 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint '/signalr/negotiate'
+INFO  2026-02-28 00:01:29,553 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:44311/signalr/negotiate?enc_auth_token=wNYmO41%2F48SHNstaLVXxHCCre29BZQl1NhC6NM3R3rzpXtPQxVzH6jEzA%2FQhXFN5tu6Fk7pO53uppm1mVXMZgxbyRVz26dnepi%2FFyB6axBY%2B6gq1GL%2BuRQgoiFUCjRN2p8w6LevViwKlHyWZZJZO1DGVSjAi1m2U%2Bog9pkHw9%2FQR4Nl%2FDPnoP9JYDMpZ1zxx09u6s0GZ9%2FQ5Sjk%2BL0UfcSCbl38X8he5w9UIn%2FHvxh7ysM1CiPLsoOwtbiieSRVmrmt0JjnipAn4%2FK283F8GrGwzwgehWsqefmUnM0ckMwNfOaJqxA4FdQOAkJd5W%2BXxvn0EW4DBPN18ygT5%2BVHg%2FBfrxQkJ4UKKwiuVhh2SKEoUj%2BsWMTcim5KzmTV5hgWiwaZNep8bK%2FjqBz4S%2FwGeE91KUq37jJprzeWe0QJ5CQu8i7cFzbvTf7kikmp2KOq%2BV2qEiECQkP1wf3jgQxfoYgzoufnBo1%2BZGZV5cwWl3RajG7ZvqJvB2Exhw%2BTPvD9r4rUIuwG0AOadYyQ%2BAPNCzoR%2F%2F0iBPz19jyQUWDwdQo%2Buc1uQ0dy8LAYauFf9sWcVfZ2%2Brx%2B76oLjeWlbQsN5Z%2BYTHCCeGoDxM%2BKM1q7gonEny6zcSRKuWA3qnZCrv50z9XH5mZoqt%2BmEcXg7xLT6cCiAj8kRu0fAO%2Bdt81qEdri95V9VBUS5OwS2HqAsFSSESMKFxvn0JcRwhUkigu2vURMd7EUjb2DvDm%2BbaCf3b6MaeGAIuqBlFzLCXuJHzVnKuUeQcHJv4IFeABNqu%2FAvHkl2cL11SdoYvFfOKd3h4B1FHt2pAurwbbngHnUopyNNJkzLXWpn0hUvetARu2pXjo94uTdal2oMdVCNIYDFy4HszR%2BEj2XMk4DYp6mnRnHGjj4Hyvaaq3bXK1dSmYDK2SPG2%2FNiEO9XebNFK%2FDIbVjDXks3zqBa3tUCKnB2ZY%2BuN5%2BEI%2FvkrIY26Olt6%2BtHmtkm%2B6LSpd4wUcEIuvUCMT%2BdBvQMMLfaAJBnEkua%2Fkdeb7xYl7oqTiVJaFnSw1Phgg%3D%3D&negotiateVersion=1 - 200 316 application/json 16.6381ms
+INFO  2026-02-28 00:01:29,558 [38   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:44311/signalr?enc_auth_token=wNYmO41%2F48SHNstaLVXxHCCre29BZQl1NhC6NM3R3rzpXtPQxVzH6jEzA%2FQhXFN5tu6Fk7pO53uppm1mVXMZgxbyRVz26dnepi%2FFyB6axBY%2B6gq1GL%2BuRQgoiFUCjRN2p8w6LevViwKlHyWZZJZO1DGVSjAi1m2U%2Bog9pkHw9%2FQR4Nl%2FDPnoP9JYDMpZ1zxx09u6s0GZ9%2FQ5Sjk%2BL0UfcSCbl38X8he5w9UIn%2FHvxh7ysM1CiPLsoOwtbiieSRVmrmt0JjnipAn4%2FK283F8GrGwzwgehWsqefmUnM0ckMwNfOaJqxA4FdQOAkJd5W%2BXxvn0EW4DBPN18ygT5%2BVHg%2FBfrxQkJ4UKKwiuVhh2SKEoUj%2BsWMTcim5KzmTV5hgWiwaZNep8bK%2FjqBz4S%2FwGeE91KUq37jJprzeWe0QJ5CQu8i7cFzbvTf7kikmp2KOq%2BV2qEiECQkP1wf3jgQxfoYgzoufnBo1%2BZGZV5cwWl3RajG7ZvqJvB2Exhw%2BTPvD9r4rUIuwG0AOadYyQ%2BAPNCzoR%2F%2F0iBPz19jyQUWDwdQo%2Buc1uQ0dy8LAYauFf9sWcVfZ2%2Brx%2B76oLjeWlbQsN5Z%2BYTHCCeGoDxM%2BKM1q7gonEny6zcSRKuWA3qnZCrv50z9XH5mZoqt%2BmEcXg7xLT6cCiAj8kRu0fAO%2Bdt81qEdri95V9VBUS5OwS2HqAsFSSESMKFxvn0JcRwhUkigu2vURMd7EUjb2DvDm%2BbaCf3b6MaeGAIuqBlFzLCXuJHzVnKuUeQcHJv4IFeABNqu%2FAvHkl2cL11SdoYvFfOKd3h4B1FHt2pAurwbbngHnUopyNNJkzLXWpn0hUvetARu2pXjo94uTdal2oMdVCNIYDFy4HszR%2BEj2XMk4DYp6mnRnHGjj4Hyvaaq3bXK1dSmYDK2SPG2%2FNiEO9XebNFK%2FDIbVjDXks3zqBa3tUCKnB2ZY%2BuN5%2BEI%2FvkrIY26Olt6%2BtHmtkm%2B6LSpd4wUcEIuvUCMT%2BdBvQMMLfaAJBnEkua%2Fkdeb7xYl7oqTiVJaFnSw1Phgg%3D%3D&id=kkRiP1uz1pTZMfbglwWzCg - - -
+INFO  2026-02-28 00:01:29,560 [38   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution successful.
+INFO  2026-02-28 00:01:29,562 [38   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint '/signalr'
+DEBUG 2026-02-28 00:01:29,598 [40   ] Abp.AspNetCore.SignalR.Hubs.AbpCommonHub - A client is connected: {"ConnectionId":"jXAWhlzCIyQkojR-WPHcHQ","IpAddress":"::1","TenantId":null,"UserId":1,"ConnectTime":"2026-02-28T00:01:29.5945275-03:00","Properties":{}}
+DEBUG 2026-02-28 00:01:29,609 [40   ] Abp.AspNetCore.SignalR.Hubs.AbpCommonHub - A client is registered: jXAWhlzCIyQkojR-WPHcHQ
+DEBUG 2026-02-28 00:01:33,521 [39   ] Abp.AspNetCore.SignalR.Hubs.AbpCommonHub - A client is disconnected: jXAWhlzCIyQkojR-WPHcHQ
+INFO  2026-02-28 00:01:33,524 [39   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint '/signalr'
+INFO  2026-02-28 00:01:33,525 [39   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:44311/signalr?enc_auth_token=wNYmO41%2F48SHNstaLVXxHCCre29BZQl1NhC6NM3R3rzpXtPQxVzH6jEzA%2FQhXFN5tu6Fk7pO53uppm1mVXMZgxbyRVz26dnepi%2FFyB6axBY%2B6gq1GL%2BuRQgoiFUCjRN2p8w6LevViwKlHyWZZJZO1DGVSjAi1m2U%2Bog9pkHw9%2FQR4Nl%2FDPnoP9JYDMpZ1zxx09u6s0GZ9%2FQ5Sjk%2BL0UfcSCbl38X8he5w9UIn%2FHvxh7ysM1CiPLsoOwtbiieSRVmrmt0JjnipAn4%2FK283F8GrGwzwgehWsqefmUnM0ckMwNfOaJqxA4FdQOAkJd5W%2BXxvn0EW4DBPN18ygT5%2BVHg%2FBfrxQkJ4UKKwiuVhh2SKEoUj%2BsWMTcim5KzmTV5hgWiwaZNep8bK%2FjqBz4S%2FwGeE91KUq37jJprzeWe0QJ5CQu8i7cFzbvTf7kikmp2KOq%2BV2qEiECQkP1wf3jgQxfoYgzoufnBo1%2BZGZV5cwWl3RajG7ZvqJvB2Exhw%2BTPvD9r4rUIuwG0AOadYyQ%2BAPNCzoR%2F%2F0iBPz19jyQUWDwdQo%2Buc1uQ0dy8LAYauFf9sWcVfZ2%2Brx%2B76oLjeWlbQsN5Z%2BYTHCCeGoDxM%2BKM1q7gonEny6zcSRKuWA3qnZCrv50z9XH5mZoqt%2BmEcXg7xLT6cCiAj8kRu0fAO%2Bdt81qEdri95V9VBUS5OwS2HqAsFSSESMKFxvn0JcRwhUkigu2vURMd7EUjb2DvDm%2BbaCf3b6MaeGAIuqBlFzLCXuJHzVnKuUeQcHJv4IFeABNqu%2FAvHkl2cL11SdoYvFfOKd3h4B1FHt2pAurwbbngHnUopyNNJkzLXWpn0hUvetARu2pXjo94uTdal2oMdVCNIYDFy4HszR%2BEj2XMk4DYp6mnRnHGjj4Hyvaaq3bXK1dSmYDK2SPG2%2FNiEO9XebNFK%2FDIbVjDXks3zqBa3tUCKnB2ZY%2BuN5%2BEI%2FvkrIY26Olt6%2BtHmtkm%2B6LSpd4wUcEIuvUCMT%2BdBvQMMLfaAJBnEkua%2Fkdeb7xYl7oqTiVJaFnSw1Phgg%3D%3D&id=kkRiP1uz1pTZMfbglwWzCg - 101 - - 3967.4384ms
+DEBUG 2026-03-02 21:19:30,460 [2    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2026-03-02 21:19:30,901 [2    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2026-03-02 21:19:30,912 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.Web.Host.Startup.RPGLIBWebHostModule, RPGLIB.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,913 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBWebCoreModule, RPGLIB.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,914 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBApplicationModule, RPGLIB.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,914 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBCoreModule, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,914 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,914 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,914 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,915 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,916 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.EntityFrameworkCore.RPGLIBEntityFrameworkModule, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,916 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,916 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,916 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,917 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,917 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,917 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:30,918 [2    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2026-03-02 21:19:31,025 [2    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:31,025 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:31,025 [2    ] o.Configuration.LanguageManagementConfig - Converted RPGLIB (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:31,025 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:31,263 [2    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: RPGLIB.EntityFrameworkCore.RPGLIBDbContext, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:31,386 [2    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2026-03-02 21:19:31,426 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2026-03-02 21:19:31,457 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2026-03-02 21:19:31,470 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: RPGLIB
+DEBUG 2026-03-02 21:19:31,489 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2026-03-02 21:19:31,495 [2    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2026-03-02 21:19:31,500 [2    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[RPGLIB.MultiTenancy.Tenant, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[RPGLIB.Authorization.Users.User, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2026-03-02 21:19:31,513 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2026-03-02 21:19:31,513 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.CreateUserDto
+DEBUG 2026-03-02 21:19:31,515 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.UserDto
+DEBUG 2026-03-02 21:19:31,516 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2026-03-02 21:19:31,516 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.UserLoginInfoDto
+DEBUG 2026-03-02 21:19:31,516 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Roles.Dto.PermissionDto
+DEBUG 2026-03-02 21:19:31,516 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2026-03-02 21:19:31,516 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.TenantDto
+INFO  2026-03-02 21:19:33,202 [2    ] tCore.Builder.RequestLocalizationOptions - Supported Request Localization Cultures: en,es-MX,fr,de,it,nl,pt-BR,tr,ru,ar,fa,ja,zh-Hans
+INFO  2026-03-02 21:19:33,495 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/ - - -
+INFO  2026-03-02 21:19:33,579 [2    ] Microsoft.Hosting.Lifetime               - Application started. Press Ctrl+C to shut down.
+INFO  2026-03-02 21:19:33,580 [2    ] Microsoft.Hosting.Lifetime               - Hosting environment: Development
+INFO  2026-03-02 21:19:33,581 [2    ] Microsoft.Hosting.Lifetime               - Content root path: C:\Users\Patrick Rafael\Desktop\Projeto RPG\Projeto\backend\src\RPGLIB.Web.Host
+INFO  2026-03-02 21:19:33,768 [10   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:33,814 [10   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller RPGLIB.Web.Host.Controllers.HomeController (RPGLIB.Web.Host).
+INFO  2026-03-02 21:19:33,985 [16   ] vc.Infrastructure.RedirectResultExecutor - Executing RedirectResult, redirecting to /swagger.
+INFO  2026-03-02 21:19:33,997 [16   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host) in 173.1417ms
+INFO  2026-03-02 21:19:33,998 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:34,038 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger - - -
+INFO  2026-03-02 21:19:34,044 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/ - 302 - - 552.9406ms
+INFO  2026-03-02 21:19:34,051 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger - 301 - - 39.2446ms
+INFO  2026-03-02 21:19:34,054 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/index.html - - -
+INFO  2026-03-02 21:19:34,133 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/index.html - 200 - text/html;charset=utf-8 48.7596ms
+INFO  2026-03-02 21:19:34,189 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/swagger-ui.css - - -
+INFO  2026-03-02 21:19:34,210 [10   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/swagger-ui-bundle.js - - -
+INFO  2026-03-02 21:19:34,227 [11   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+INFO  2026-03-02 21:19:34,256 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/swagger-ui.css - 200 154949 text/css 40.7129ms
+INFO  2026-03-02 21:19:34,257 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/swagger-ui-standalone-preset.js - - -
+INFO  2026-03-02 21:19:34,260 [10   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+INFO  2026-03-02 21:19:34,263 [15   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+INFO  2026-03-02 21:19:34,269 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/swagger-ui-standalone-preset.js - 200 229223 text/javascript 11.2942ms
+INFO  2026-03-02 21:19:34,275 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/ui/abp.js - - -
+INFO  2026-03-02 21:19:34,282 [5    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/swagger-ui-bundle.js - 200 1484234 text/javascript 92.8282ms
+INFO  2026-03-02 21:19:34,302 [16   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger/ui/abp.js'. Physical path: 'C:\Users\Patrick Rafael\Desktop\Projeto RPG\Projeto\backend\src\RPGLIB.Web.Host\wwwroot\swagger\ui\abp.js'
+INFO  2026-03-02 21:19:34,303 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/ui/abp.js - 200 3697 text/javascript 28.4102ms
+INFO  2026-03-02 21:19:34,308 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - - -
+INFO  2026-03-02 21:19:34,309 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/ui/abp.swagger.js - - -
+INFO  2026-03-02 21:19:34,313 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript;+charset=utf-8 5.0003ms
+INFO  2026-03-02 21:19:34,316 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_vs/browserLink - - -
+INFO  2026-03-02 21:19:34,332 [15   ] NetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger/ui/abp.swagger.js'. Physical path: 'C:\Users\Patrick Rafael\Desktop\Projeto RPG\Projeto\backend\src\RPGLIB.Web.Host\wwwroot\swagger\ui\abp.swagger.js'
+INFO  2026-03-02 21:19:34,333 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/ui/abp.swagger.js - 200 8029 text/javascript 24.4464ms
+INFO  2026-03-02 21:19:34,379 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 32.5318ms
+INFO  2026-03-02 21:19:34,425 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - - -
+INFO  2026-03-02 21:19:34,459 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - - -
+INFO  2026-03-02 21:19:34,520 [16   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:34'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:19:34,520 [14   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:34'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:19:34,522 [14   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:34'.
+INFO  2026-03-02 21:19:34,523 [16   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:34'.
+INFO  2026-03-02 21:19:34,550 [14   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:34,554 [14   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "SetCookie", controller = "AntiForgery", area = ""}. Executing controller action with signature Void SetCookie() on controller RPGLIB.Web.Host.Controllers.AntiForgeryController (RPGLIB.Web.Host).
+INFO  2026-03-02 21:19:34,567 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 108.1525ms
+INFO  2026-03-02 21:19:34,575 [14   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-03-02 21:19:34,582 [14   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host) in 26.7023ms
+INFO  2026-03-02 21:19:34,583 [14   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:34,584 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - 200 - application/json;+charset=utf-8 159.5370ms
+DEBUG 2026-03-02 21:19:54,054 [2    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2026-03-02 21:19:54,139 [2    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2026-03-02 21:19:54,148 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.Web.Host.Startup.RPGLIBWebHostModule, RPGLIB.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,149 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBWebCoreModule, RPGLIB.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,149 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBApplicationModule, RPGLIB.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,149 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBCoreModule, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,150 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,150 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,150 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,151 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,151 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.EntityFrameworkCore.RPGLIBEntityFrameworkModule, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,151 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,151 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,152 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,152 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,152 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,152 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,153 [2    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2026-03-02 21:19:54,196 [2    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:54,196 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:54,196 [2    ] o.Configuration.LanguageManagementConfig - Converted RPGLIB (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:54,196 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:19:54,408 [2    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: RPGLIB.EntityFrameworkCore.RPGLIBDbContext, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:19:54,508 [2    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2026-03-02 21:19:54,551 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2026-03-02 21:19:54,581 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2026-03-02 21:19:54,593 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: RPGLIB
+DEBUG 2026-03-02 21:19:54,611 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2026-03-02 21:19:54,618 [2    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2026-03-02 21:19:54,622 [2    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[RPGLIB.MultiTenancy.Tenant, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[RPGLIB.Authorization.Users.User, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2026-03-02 21:19:54,635 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2026-03-02 21:19:54,635 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.CreateUserDto
+DEBUG 2026-03-02 21:19:54,638 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.UserDto
+DEBUG 2026-03-02 21:19:54,638 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2026-03-02 21:19:54,638 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.UserLoginInfoDto
+DEBUG 2026-03-02 21:19:54,638 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Roles.Dto.PermissionDto
+DEBUG 2026-03-02 21:19:54,638 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2026-03-02 21:19:54,638 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.TenantDto
+INFO  2026-03-02 21:19:56,350 [2    ] tCore.Builder.RequestLocalizationOptions - Supported Request Localization Cultures: en,es-MX,fr,de,it,nl,pt-BR,tr,ru,ar,fa,ja,zh-Hans
+INFO  2026-03-02 21:19:56,562 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/ - - -
+INFO  2026-03-02 21:19:56,630 [2    ] Microsoft.Hosting.Lifetime               - Application started. Press Ctrl+C to shut down.
+INFO  2026-03-02 21:19:56,631 [2    ] Microsoft.Hosting.Lifetime               - Hosting environment: Development
+INFO  2026-03-02 21:19:56,632 [2    ] Microsoft.Hosting.Lifetime               - Content root path: C:\Users\Patrick Rafael\Desktop\Projeto RPG\Projeto\backend\src\RPGLIB.Web.Host
+INFO  2026-03-02 21:19:56,772 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:56,813 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller RPGLIB.Web.Host.Controllers.HomeController (RPGLIB.Web.Host).
+INFO  2026-03-02 21:19:56,986 [14   ] vc.Infrastructure.RedirectResultExecutor - Executing RedirectResult, redirecting to /swagger.
+INFO  2026-03-02 21:19:56,997 [14   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host) in 174.8407ms
+INFO  2026-03-02 21:19:56,998 [14   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:57,011 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/ - 302 - - 453.4691ms
+INFO  2026-03-02 21:19:57,133 [7    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_vs/browserLink - - -
+INFO  2026-03-02 21:19:57,161 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - - -
+INFO  2026-03-02 21:19:57,170 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript;+charset=utf-8 37.3476ms
+INFO  2026-03-02 21:19:57,190 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 57.2779ms
+INFO  2026-03-02 21:19:57,247 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - - -
+INFO  2026-03-02 21:19:57,321 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - - -
+INFO  2026-03-02 21:19:57,334 [15   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:57'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:19:57,334 [16   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:57'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:19:57,341 [15   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:57'.
+INFO  2026-03-02 21:19:57,341 [16   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:19:57'.
+INFO  2026-03-02 21:19:57,365 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:57,369 [16   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "SetCookie", controller = "AntiForgery", area = ""}. Executing controller action with signature Void SetCookie() on controller RPGLIB.Web.Host.Controllers.AntiForgeryController (RPGLIB.Web.Host).
+INFO  2026-03-02 21:19:57,382 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 60.2653ms
+INFO  2026-03-02 21:19:57,391 [15   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-03-02 21:19:57,397 [15   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host) in 27.3262ms
+INFO  2026-03-02 21:19:57,398 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:19:57,399 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - 200 - application/json;+charset=utf-8 152.1347ms
+INFO  2026-03-02 21:21:59,056 [15   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:44311/api/services/app/FichaDadosBasicos/Create - application/json 216
+INFO  2026-03-02 21:21:59,058 [15   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution failed.
+INFO  2026-03-02 21:21:59,060 [15   ] pNetCore.Cors.Infrastructure.CorsService - Request origin https://localhost:44311 does not have permission to access the resource.
+INFO  2026-03-02 21:21:59,087 [15   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:21:59'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:21:59,088 [15   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:21:59'.
+INFO  2026-03-02 21:21:59,089 [15   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application)'
+INFO  2026-03-02 21:21:59,099 [15   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "Create", controller = "FichaDadosBasicos"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.FichaDadosBasicos.Dto.FichaDadosBasicosDto] CreateAsync(RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto) on controller RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService (RPGLIB.Application).
+ERROR 2026-03-02 21:21:59,229 [16   ] Mvc.ExceptionHandling.AbpExceptionFilter - Missing type map configuration or unsupported mapping.
+
+Mapping types:
+CreateFichaDadosBasicosDto -> FichaDadosBasicos
+RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto -> RPGLIB.Entities.FichaDadosBasicos
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+CreateFichaDadosBasicosDto -> FichaDadosBasicos
+RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto -> RPGLIB.Entities.FichaDadosBasicos
+   at lambda_method1837(Closure, Object, FichaDadosBasicos, ResolutionContext)
+   at Abp.AutoMapper.AutoMapperObjectMapper.Map[TDestination](Object source)
+   at Abp.Application.Services.CrudAppServiceBase`6.MapToEntity(TCreateInput createInput)
+   at Abp.Application.Services.AsyncCrudAppService`8.CreateAsync(TCreateInput input)
+   at lambda_method1824(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+INFO  2026-03-02 21:21:59,248 [16   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-03-02 21:21:59,250 [16   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application) in 150.0282ms
+INFO  2026-03-02 21:21:59,251 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application)'
+INFO  2026-03-02 21:21:59,252 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:44311/api/services/app/FichaDadosBasicos/Create - 500 - application/json;+charset=utf-8 196.7588ms
+INFO  2026-03-02 21:23:02,679 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:44311/api/services/app/FichaDadosBasicos/Create - application/json 216
+INFO  2026-03-02 21:23:02,680 [14   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution failed.
+INFO  2026-03-02 21:23:02,681 [14   ] pNetCore.Cors.Infrastructure.CorsService - Request origin https://localhost:44311 does not have permission to access the resource.
+INFO  2026-03-02 21:23:02,684 [14   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:23:02'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:23:02,685 [14   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:23:02'.
+INFO  2026-03-02 21:23:02,686 [14   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application)'
+INFO  2026-03-02 21:23:02,689 [14   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "Create", controller = "FichaDadosBasicos"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.FichaDadosBasicos.Dto.FichaDadosBasicosDto] CreateAsync(RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto) on controller RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService (RPGLIB.Application).
+ERROR 2026-03-02 21:23:02,697 [26   ] Mvc.ExceptionHandling.AbpExceptionFilter - Missing type map configuration or unsupported mapping.
+
+Mapping types:
+CreateFichaDadosBasicosDto -> FichaDadosBasicos
+RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto -> RPGLIB.Entities.FichaDadosBasicos
+AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+CreateFichaDadosBasicosDto -> FichaDadosBasicos
+RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto -> RPGLIB.Entities.FichaDadosBasicos
+   at lambda_method1837(Closure, Object, FichaDadosBasicos, ResolutionContext)
+   at Abp.AutoMapper.AutoMapperObjectMapper.Map[TDestination](Object source)
+   at Abp.Application.Services.CrudAppServiceBase`6.MapToEntity(TCreateInput createInput)
+   at Abp.Application.Services.AsyncCrudAppService`8.CreateAsync(TCreateInput input)
+   at lambda_method1824(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextExceptionFilterAsync>g__Awaited|26_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+INFO  2026-03-02 21:23:02,699 [26   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-03-02 21:23:02,700 [26   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application) in 10.6583ms
+INFO  2026-03-02 21:23:02,701 [26   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application)'
+INFO  2026-03-02 21:23:02,701 [26   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:44311/api/services/app/FichaDadosBasicos/Create - 500 - application/json;+charset=utf-8 23.3273ms
+DEBUG 2026-03-02 21:30:41,048 [2    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2026-03-02 21:30:41,152 [2    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2026-03-02 21:30:41,162 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.Web.Host.Startup.RPGLIBWebHostModule, RPGLIB.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,163 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBWebCoreModule, RPGLIB.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,163 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBApplicationModule, RPGLIB.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,164 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.RPGLIBCoreModule, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,164 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,164 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,164 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,165 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,165 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: RPGLIB.EntityFrameworkCore.RPGLIBEntityFrameworkModule, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,165 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,166 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,166 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,166 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,166 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,166 [2    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=10.2.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,167 [2    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2026-03-02 21:30:41,205 [2    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:30:41,205 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:30:41,205 [2    ] o.Configuration.LanguageManagementConfig - Converted RPGLIB (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:30:41,205 [2    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2026-03-02 21:30:41,488 [2    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: RPGLIB.EntityFrameworkCore.RPGLIBDbContext, RPGLIB.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2026-03-02 21:30:41,591 [2    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2026-03-02 21:30:41,644 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2026-03-02 21:30:41,673 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2026-03-02 21:30:41,686 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: RPGLIB
+DEBUG 2026-03-02 21:30:41,703 [2    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2026-03-02 21:30:41,709 [2    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2026-03-02 21:30:41,714 [2    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[RPGLIB.MultiTenancy.Tenant, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[RPGLIB.Authorization.Users.User, RPGLIB.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2026-03-02 21:30:41,726 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2026-03-02 21:30:41,727 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.CreateUserDto
+DEBUG 2026-03-02 21:30:41,729 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Users.Dto.UserDto
+DEBUG 2026-03-02 21:30:41,729 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2026-03-02 21:30:41,729 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Sessions.Dto.UserLoginInfoDto
+DEBUG 2026-03-02 21:30:41,729 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.Roles.Dto.PermissionDto
+DEBUG 2026-03-02 21:30:41,729 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2026-03-02 21:30:41,729 [2    ] Abp.AutoMapper.AbpAutoMapperModule       - RPGLIB.MultiTenancy.Dto.TenantDto
+INFO  2026-03-02 21:30:43,514 [2    ] tCore.Builder.RequestLocalizationOptions - Supported Request Localization Cultures: en,es-MX,fr,de,it,nl,pt-BR,tr,ru,ar,fa,ja,zh-Hans
+INFO  2026-03-02 21:30:43,729 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/ - - -
+INFO  2026-03-02 21:30:43,769 [2    ] Microsoft.Hosting.Lifetime               - Application started. Press Ctrl+C to shut down.
+INFO  2026-03-02 21:30:43,770 [2    ] Microsoft.Hosting.Lifetime               - Hosting environment: Development
+INFO  2026-03-02 21:30:43,831 [2    ] Microsoft.Hosting.Lifetime               - Content root path: C:\Users\Patrick Rafael\Desktop\Projeto RPG\Projeto\backend\src\RPGLIB.Web.Host
+INFO  2026-03-02 21:30:43,919 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:30:43,961 [16   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller RPGLIB.Web.Host.Controllers.HomeController (RPGLIB.Web.Host).
+INFO  2026-03-02 21:30:44,131 [16   ] vc.Infrastructure.RedirectResultExecutor - Executing RedirectResult, redirecting to /swagger.
+INFO  2026-03-02 21:30:44,142 [16   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host) in 171.2415ms
+INFO  2026-03-02 21:30:44,143 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.HomeController.Index (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:30:44,161 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/ - 302 - - 431.4028ms
+INFO  2026-03-02 21:30:44,255 [7    ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_vs/browserLink - - -
+INFO  2026-03-02 21:30:44,281 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - - -
+INFO  2026-03-02 21:30:44,292 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript;+charset=utf-8 36.8692ms
+INFO  2026-03-02 21:30:44,352 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 98.1442ms
+INFO  2026-03-02 21:30:44,391 [16   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - - -
+INFO  2026-03-02 21:30:44,443 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - - -
+INFO  2026-03-02 21:30:44,476 [16   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:30:44'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:30:44,476 [11   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:30:44'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:30:44,481 [11   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:30:44'.
+INFO  2026-03-02 21:30:44,481 [16   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:30:44'.
+INFO  2026-03-02 21:30:44,483 [16   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:30:44,487 [16   ] c.Infrastructure.ControllerActionInvoker - Route matched with {action = "SetCookie", controller = "AntiForgery", area = ""}. Executing controller action with signature Void SetCookie() on controller RPGLIB.Web.Host.Controllers.AntiForgeryController (RPGLIB.Web.Host).
+INFO  2026-03-02 21:30:44,531 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 59.4972ms
+INFO  2026-03-02 21:30:44,542 [11   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-03-02 21:30:44,551 [11   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host) in 61.6358ms
+INFO  2026-03-02 21:30:44,552 [11   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.Web.Host.Controllers.AntiForgeryController.SetCookie (RPGLIB.Web.Host)'
+INFO  2026-03-02 21:30:44,553 [11   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:44311/AntiForgery/SetCookie - 200 - application/json;+charset=utf-8 162.5980ms
+INFO  2026-03-02 21:33:33,146 [25   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:44311/api/services/app/FichaDadosBasicos/Create - application/json 209
+INFO  2026-03-02 21:33:33,149 [25   ] pNetCore.Cors.Infrastructure.CorsService - CORS policy execution failed.
+INFO  2026-03-02 21:33:33,150 [25   ] pNetCore.Cors.Infrastructure.CorsService - Request origin https://localhost:44311 does not have permission to access the resource.
+INFO  2026-03-02 21:33:33,187 [25   ] uthentication.JwtBearer.JwtBearerHandler - Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:33:33'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+INFO  2026-03-02 21:33:33,188 [25   ] uthentication.JwtBearer.JwtBearerHandler - JwtBearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '01/03/2026 03:01:28', Current time (UTC): '03/03/2026 00:33:33'.
+INFO  2026-03-02 21:33:33,189 [25   ] ft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application)'
+INFO  2026-03-02 21:33:33,198 [25   ] c.Infrastructure.ControllerActionInvoker - Route matched with {area = "app", action = "Create", controller = "FichaDadosBasicos"}. Executing controller action with signature System.Threading.Tasks.Task`1[RPGLIB.FichaDadosBasicos.Dto.FichaDadosBasicosDto] CreateAsync(RPGLIB.FichaDadosBasicos.Dto.CreateFichaDadosBasicosDto) on controller RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService (RPGLIB.Application).
+INFO  2026-03-02 21:33:33,326 [14   ] .Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type 'Abp.Web.Models.AjaxResponse'.
+INFO  2026-03-02 21:33:33,331 [14   ] c.Infrastructure.ControllerActionInvoker - Executed action RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application) in 132.751ms
+INFO  2026-03-02 21:33:33,332 [14   ] ft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'RPGLIB.FichaDadosBasicos.FichaDadosBasicosAppService.CreateAsync (RPGLIB.Application)'
+INFO  2026-03-02 21:33:33,333 [14   ] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:44311/api/services/app/FichaDadosBasicos/Create - 200 - application/json;+charset=utf-8 188.1342ms
